@@ -25,6 +25,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0027-remove-element) |
@@ -60,6 +61,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0283-move-zeroes) |
@@ -89,4 +91,8 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0392-is-subsequence) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
