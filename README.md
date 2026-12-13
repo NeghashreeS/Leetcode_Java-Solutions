@@ -35,11 +35,13 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0136-single-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0136-single-number) |
 | [0283-move-zeroes](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0704-binary-search) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0013-roman-to-integer) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Math
 |  |
 | ------- |
@@ -66,6 +68,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0027-remove-element](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0392-is-subsequence) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Binary Search
 |  |
 | ------- |
@@ -95,4 +98,8 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0011-container-with-most-water) |
+## Sorting
+|  |
+| ------- |
+| [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 <!---LeetCode Topics End-->
