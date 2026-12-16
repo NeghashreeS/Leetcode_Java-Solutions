@@ -51,6 +51,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0066-plus-one](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0367-valid-perfect-square) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 ## String
 |  |
 | ------- |
@@ -58,6 +59,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0014-longest-common-prefix](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0014-longest-common-prefix) |
 | [0344-reverse-string](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0392-is-subsequence) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Trie
 |  |
 | ------- |
@@ -107,4 +109,12 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
