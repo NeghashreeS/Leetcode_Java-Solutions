@@ -33,6 +33,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0035-search-insert-position](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0136-single-number) |
+| [0238-product-of-array-except-self](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0283-move-zeroes) |
 | [0605-can-place-flowers](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0704-binary-search) |
@@ -126,4 +127,8 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
