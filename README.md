@@ -64,6 +64,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0344-reverse-string](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0443-string-compression) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1768-merge-strings-alternately) |
 ## Trie
@@ -81,6 +82,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0344-reverse-string](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0443-string-compression) |
 | [0977-squares-of-a-sorted-array](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1768-merge-strings-alternately) |
