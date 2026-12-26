@@ -35,6 +35,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0136-single-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0136-single-number) |
 | [0238-product-of-array-except-self](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -115,6 +116,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0011-container-with-most-water) |
+| [0334-increasing-triplet-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0605-can-place-flowers) |
 ## Sorting
 |  |
@@ -133,4 +135,8 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0238-product-of-array-except-self) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
