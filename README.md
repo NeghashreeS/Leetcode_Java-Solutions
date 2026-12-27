@@ -41,6 +41,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0977-squares-of-a-sorted-array](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Hash Table
 |  |
 | ------- |
@@ -87,6 +88,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0977-squares-of-a-sorted-array](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1768-merge-strings-alternately) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Binary Search
 |  |
 | ------- |
@@ -96,6 +98,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0367-valid-perfect-square](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0704-binary-search) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Newton's Method
 |  |
 | ------- |
@@ -123,6 +126,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Euclidean Algorithm
 |  |
 | ------- |
