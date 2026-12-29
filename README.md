@@ -39,6 +39,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0334-increasing-triplet-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -100,6 +101,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0367-valid-perfect-square](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0875-koko-eating-bananas) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Newton's Method
 |  |
