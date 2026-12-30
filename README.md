@@ -115,9 +115,11 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 |  |
 | ------- |
 | [0136-single-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0136-single-number) |
+| [0338-counting-bits](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0338-counting-bits) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0392-is-subsequence) |
 ## Greedy
 |  |
