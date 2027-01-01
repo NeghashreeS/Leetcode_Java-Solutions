@@ -35,6 +35,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0136-single-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0162-find-peak-element) |
 | [0238-product-of-array-except-self](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0605-can-place-flowers) |
@@ -49,6 +50,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | ------- |
 | [0001-two-sum](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0013-roman-to-integer) |
+| [0268-missing-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0268-missing-number) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Math
 |  |
@@ -57,6 +59,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0013-roman-to-integer](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0367-valid-perfect-square) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 ## String
@@ -98,6 +101,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 | [0035-search-insert-position](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0162-find-peak-element) |
+| [0268-missing-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0704-binary-search) |
@@ -115,6 +119,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 |  |
 | ------- |
 | [0136-single-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0338-counting-bits) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 ## Dynamic Programming
@@ -131,6 +136,7 @@ I aim to solve LeetCode problems consistently, improve my coding efficiency, and
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/NeghashreeS/Leetcode_Java-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
